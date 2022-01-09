@@ -1,6 +1,6 @@
 | Sl. No. | Name of Member | Roll No. | SRN No. | Contact No. | E-mail ID |
 |---------|----------------|----------|---------|-------------|-----------|
-|1.| Paras Bharatesh Bennadi | 1724 | 01fe21bec256 | +91 9591721068 | pbbennadi@gmail.com |
+|1.| Paras Bharatesh Bennadi | 1724 | 01fe21bec256 | +91 9591721068 | pbbennadi@kletech.ac.in |
 |2.| Venkatesh Mane | | 01fe21bec | +91 9538561239 | |
 |3.| Mohit B A | | 01fe21b | +91 9353024230 | |
 |4.| | | 01fe21b | +91 8431649947 |
