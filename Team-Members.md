@@ -2,6 +2,6 @@
 |---------|----------------|----------|--------|---------|-------------|-----------|
 |1.| Paras Bharatesh Bennadi | 1724 | Electronics & Communication | 01fe21bec256 | +91 9591721068 | pbbennadi@kletech.ac.in |
 |2.| Venkatesh Mane | | | 01fe21bec | +91 9538561239 | |
-|3.| Mohit B A | || 01fe21b | +91 9353024230 | |
+|3.| Mohit B A |1735 || 01fe21b267 | +91 9353024230 | |
 |4.| | | | 01fe21b | +91 8431649947 |
 |5.|Dhanashree R Patil| 1713| Computer science and engineering| 01fe21bcs310| +91 9620356018 |dp6583893@gmail.com |
