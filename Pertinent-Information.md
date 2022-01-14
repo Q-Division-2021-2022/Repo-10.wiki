@@ -1,3 +1,3 @@
 | Sl. No. | Name of Member | The Idea |Components Needed | Working Principle | References/Links | 
 |---------|----------------|----------|------------------|-------------------|------------------|
-|1.||||||
+|1.|Dhanashree R Patil|Automatic capsule filling and sealing machine|Conveyor best assembly,water tank,DC gear motor,IR sensor|working principle of automatic capsule filling machine with which saperation filling and locking can be done automatically.The machine that can greately improve production efficiency and reduce labor costs|https://youtu.be/p9xj1-kqqe4|
