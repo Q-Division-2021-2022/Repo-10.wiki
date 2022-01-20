@@ -1,3 +1,0 @@
-|Sl.No|Name of member|The idea|Components Needed|Working principle|reference link|
-|-----|--------------|--------|-----------------|-----------------|--------------|
-|1|MOHITH B A|Grocery's Band sealing machine|Temperature controller,speed controller,power and heating indication button/switch,nichrome wire|working principle of grocery's band sealing machine is the electro-thermal parts produce heat the top and bottom of the heating block thats seal the plastic bag/cover|https://youtu.be/p9I4M-XO8xg|
