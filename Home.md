@@ -2,6 +2,9 @@
 
 Welcome to the Project Filling & sealing Machine!!!
 
+##  Need Statement
+Women are gifted an art of multitasking. Women are in need of saving some time for personal care. So by using ****Filling & Sealing Machine**** which can save certain amount of time in their daily routine.
+
 ## Abstract
 In India, small-scale industries or businesses are many in number, hence it is great economically for the country superficially. But most of them pack their products manually which cannot meet the demands of the country as a whole and is not optimally hygienic as whole process is contact oriented. This  limits their production as well as their business. 
 
