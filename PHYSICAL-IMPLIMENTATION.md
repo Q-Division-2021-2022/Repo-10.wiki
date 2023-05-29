@@ -3,5 +3,5 @@
 # Sprint 2
 ![photo_2022-04-04_23-04-19](https://user-images.githubusercontent.com/97280880/161599955-19b2f352-87e1-44c9-a430-74b842b3d0a7.jpg)
 
-# Sprint3
+# Sprint 3
 ![image](https://user-images.githubusercontent.com/97280880/161595784-657994bf-0de5-44f4-b410-b90d900a8fb2.png)
